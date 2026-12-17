@@ -45,7 +45,7 @@ const igSvg = (
 
 export function WorkshopsSection() {
   return (
-    <section id="workshops" className="px-4 py-16 sm:px-6 md:py-24 lg:py-32">
+    <section id="workshops" className="px-4 pt-16 pb-8 sm:px-6 md:pt-24 md:pb-10 lg:pt-32 lg:pb-12">
       <div className="mx-auto max-w-7xl">
         <div className="mb-12 text-center md:mb-16">
           <Badge

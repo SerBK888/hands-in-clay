@@ -65,7 +65,7 @@ function Stars({ className }: { className?: string }) {
 
 export function ReviewsSection() {
   return (
-    <section id="reviews" className="px-4 py-16 sm:px-6 md:py-24 lg:py-32">
+    <section id="reviews" className="px-4 pt-8 pb-16 sm:px-6 md:pt-10 md:pb-24 lg:pt-12 lg:pb-32">
       <div className="mx-auto max-w-7xl">
         <div className="mb-10 text-center md:mb-14">
           <Badge
