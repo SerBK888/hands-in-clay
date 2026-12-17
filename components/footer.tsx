@@ -18,8 +18,9 @@ export function Footer() {
               <span className="text-lg font-semibold">Hands in Clay</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-xs">
-              A pottery studio and workshop space by Suljo, dedicated to the
-              timeless art of ceramics.
+              Hands in Clay (Ruke u glini) — a pottery studio and workshop space
+              by Suljo on Pelješac, southern Dalmatia, dedicated to the timeless
+              art of ceramics.
             </p>
           </div>
 
@@ -31,7 +32,9 @@ export function Footer() {
               <li className="flex items-start gap-2">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-terracotta" />
                 <span>
-                  Mirce, Lovište
+                  338 Mirce, 20269 Lovište
+                  <br />
+                  Pelješac, southern Dalmatia
                   <br />
                   Croatia
                 </span>
@@ -45,6 +48,16 @@ export function Footer() {
                   className="hover:text-terracotta transition-colors break-all"
                 >
                   @suki_ceramics00
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.google.com/maps/place/Ruke+u+glini/@43.0310701,17.0273155,17z/data=!3m1!4b1!4m6!3m5!1s0x134a5bd8b1147fd9:0x64b94a7abd85da46!8m2!3d43.0310701!4d17.0273155!16s%2Fg%2F11zbnkf31y"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-terracotta transition-colors"
+                >
+                  Find us on Google Maps
                 </a>
               </li>
             </ul>

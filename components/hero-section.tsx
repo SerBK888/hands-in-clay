@@ -23,8 +23,9 @@ export function HeroSection() {
           <span className="text-terracotta">of Clay</span>
         </h1>
         <p className="animate-fade-in-up-delay-2 max-w-sm text-base leading-relaxed text-muted-foreground sm:max-w-md sm:text-lg">
-          Discover the meditative craft of pottery. Shape, glaze, and fire
-          your own creations in our intimate studio workshops.
+          Discover the meditative craft of pottery in Lovište on Pelješac,
+          southern Dalmatia. Shape, glaze, and fire your own creations in our
+          intimate studio workshops.
         </p>
         <div className="animate-fade-in-up-delay-2 mt-2 flex flex-col gap-3 sm:flex-row sm:gap-4">
           <a

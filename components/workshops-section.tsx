@@ -154,7 +154,7 @@ export function WorkshopsSection() {
             </p>
             <div className="mt-2 flex items-center gap-1.5 text-xs text-muted-foreground">
               <MapPin className="h-3.5 w-3.5 shrink-0 text-terracotta" />
-              Mirce, Lovište
+              Mirce, Lovište · Pelješac, southern Dalmatia
             </div>
           </div>
           <a
