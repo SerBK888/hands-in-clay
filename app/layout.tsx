@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { LocalBusinessJsonLd } from "@/components/local-business-json-ld";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -12,6 +13,11 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const siteUrl = "https://www.handsinclay.eu";
+const title = "Hands in Clay — Pottery Workshops in Lovište, Pelješac | Dalmatia, Croatia";
+const description =
+  "Pottery workshops in Lovište on Pelješac, southern Dalmatia, Croatia. Shape, glaze, and fire your own creations at Hands in Clay (Ruke u glini).";
+
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
@@ -19,9 +25,34 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Hands in Clay — Pottery Studio & Workshops",
-  description:
-    "Discover the meditative craft of pottery. Shape, glaze, and fire your own creations in our intimate studio workshops in Portland, OR.",
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_HR",
+    url: siteUrl,
+    siteName: "Hands in Clay",
+    title,
+    description,
+    images: [
+      {
+        url: "/gallery/wheel-teaching.png",
+        width: 1200,
+        height: 800,
+        alt: "Pottery workshop at Hands in Clay in Lovište, Pelješac",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: ["/gallery/wheel-teaching.png"],
+  },
 };
 
 export default function RootLayout({
@@ -34,7 +65,10 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <LocalBusinessJsonLd />
+        {children}
+      </body>
     </html>
   );
 }

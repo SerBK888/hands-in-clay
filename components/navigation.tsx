@@ -42,6 +42,8 @@ export function Navigation() {
         <div className="hidden md:block">
           <Button
             size="sm"
+            nativeButton={false}
+            render={<Link href="/#contact" />}
             className="bg-terracotta text-cream hover:bg-kiln cursor-pointer"
           >
             Book a Class
@@ -74,6 +76,8 @@ export function Navigation() {
             <li className="pt-2">
               <Button
                 size="sm"
+                nativeButton={false}
+                render={<Link href="/#contact" onClick={() => setOpen(false)} />}
                 className="w-full bg-terracotta text-cream hover:bg-kiln cursor-pointer"
               >
                 Book a Class
