@@ -34,3 +34,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## SEO / GEO
+
+Monthly on-page SEO and local GEO audits (Pelješac / Dalmatia / Croatia) run via a Cursor Automation and open a report-only PR. See [docs/seo-geo/README.md](docs/seo-geo/README.md) for how it is set up and how to use it.

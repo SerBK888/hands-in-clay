@@ -5,6 +5,7 @@ import { Navigation } from "@/components/navigation";
 import { HeroSection } from "@/components/hero-section";
 import { WorkshopsSection } from "@/components/workshops-section";
 import { AboutSection } from "@/components/about-section";
+import { ReviewsSection } from "@/components/reviews-section";
 import { Footer } from "@/components/footer";
 
 const PotteryShader = dynamic(
@@ -23,6 +24,7 @@ export function PotteryHome() {
           <HeroSection />
           <AboutSection />
           <WorkshopsSection />
+          <ReviewsSection />
         </main>
         <Footer />
       </div>
